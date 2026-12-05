@@ -1,0 +1,7 @@
+interface:
+  display_name: "UX Psychology"
+  short_description: "Apply behavioral psychology principles to web design"
+  default_prompt: "Review this page through a UX psychology lens."
+
+policy:
+  allow_implicit_invocation: false

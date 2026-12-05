@@ -1,6 +1,11 @@
 ---
 name: ux-psychology
 description: Advisory layer that applies 65 behavioral psychology principles (Kahneman, Norman, Cialdini, NN/g) to web design decisions. Use when designing or reviewing landing pages, pricing pages, onboarding flows, dashboards, checkout flows, or any page where you want users to take an action. Surfaces the 3-5 most relevant principles per page type, with concrete implementation changes and ethical anti-patterns to avoid.
+license: MIT
+metadata:
+  author: Glen Healy
+  version: "1.1.0"
+disable-model-invocation: true
 ---
 
 # UX Psychology Skill
